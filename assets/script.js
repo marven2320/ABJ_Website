@@ -18,6 +18,7 @@
     "glove-box": "RFQ: Laboratory Scale Glove Box for Wet Laboratories",
     "uav-power": "RFQ: Transformerless Power Supply for Tethered UAV Applications",
     "pv-estimate": "RFQ: PV Estimate and Installation",
+    "exam-wizard": "RFQ: Exam Wizard Online Exam Platform",
     "other": "Other"
   };
 
